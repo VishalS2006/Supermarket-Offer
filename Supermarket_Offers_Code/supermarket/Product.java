@@ -1,0 +1,29 @@
+package supermarket;
+
+public class Product {
+    private String productName;
+    private double unitPrice;
+    private int quantity;
+
+    public Product(String productName, double unitPrice, int quantity) {
+        this.productName = productName;
+        this.unitPrice = unitPrice;
+        this.quantity = quantity;
+    }
+
+    public double calculateTotal() {
+        return unitPrice * quantity;
+    }
+
+    public String getProductName() {
+        return productName;
+    }
+
+    public double getUnitPrice() {
+        return unitPrice;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+}
